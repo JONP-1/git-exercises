@@ -1,1 +1,0 @@
-echo idnex 4

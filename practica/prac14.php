@@ -1,1 +1,0 @@
-echo rpactica 14

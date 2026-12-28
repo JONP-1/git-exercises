@@ -1,1 +1,0 @@
-echo pract 19

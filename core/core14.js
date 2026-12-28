@@ -1,1 +1,0 @@
-const vore14=""

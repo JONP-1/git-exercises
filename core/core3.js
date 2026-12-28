@@ -1,1 +1,0 @@
-const conre3="micore3";

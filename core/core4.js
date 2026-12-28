@@ -1,1 +1,0 @@
-const core4="micore444";
